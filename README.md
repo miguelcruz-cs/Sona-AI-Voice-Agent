@@ -93,4 +93,8 @@ These are the same decisions made when deploying AI in a support environment. Th
 
 ---
 
-Miguel Cruz · [mpascualcruz.com](https://mpascualcruz.com) · Support & Enablement Systems · 2026
+## About
+
+**Miguel Cruz** · Product Support · QA · Enablement · Montreal, QC
+
+[mpascualcruz.com](https://mpascualcruz.com) · [LinkedIn](https://www.linkedin.com/in/mpascualcruz/) · [GitHub](https://github.com/miguelcruz-cs)
